@@ -12,23 +12,23 @@ Budget follow-up relied on a large Excel file mixing project deadlines and analy
 
 | Page | Purpose |
 | --- | --- |
-| **Accueil** (`presentation.py`) | Key figures and the list of missions about to expire |
-| **Par ligne analytique** (`Mission_par_Ligne_analytique.py`) | All missions attached to one analytical budget line |
-| **Par scientifique** (`Mission_par_Scientifique.py`) | All missions and amounts linked to one researcher |
-| **Table complète** (`Table_complete.py`) | The full cleaned dataset, sortable and filterable |
+| **Home** (`home.py`) | Key figures and the list of missions about to expire |
+| **By analytical line** (`by_analytical_line.py`) | All missions attached to one analytical budget line |
+| **By scientist** (`by_scientist.py`) | All missions and amounts linked to one researcher |
+| **Full table** (`full_table.py`) | The full cleaned dataset, sortable and filterable |
 
 Under the hood:
 
 - Parses two sheets of the source workbook (project end dates, analytical and budget data).
 - Splits raw blocks using INRAE's internal markers (e.g. `BPP`) and turns them into structured records.
-- Normalises text statuses (`Terminé`, `PROLONGE`, …) into dates or explicit placeholders.
+- Normalises text statuses (e.g. "completed", "extended") into dates or explicit placeholders.
 - Supports filtering and sorting by date, amount, scientist or analytical line.
 
 ## Run it
 
 ```bash
 pip install -r requirements.txt
-streamlit run app_excel.py
+streamlit run app.py
 ```
 
 The app expects an Excel file following INRAE's internal layout (`Cible.xlsx`). **No real data is included in this repository.**

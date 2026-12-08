@@ -8,8 +8,8 @@ Streamlit application built during a freelance mission for **INRAE** (French Nat
 
 | Page | Purpose |
 | --- | --- |
-| **Besoins individuels** (`besoin_individuel.py`) | Per-agent view: select a unit (pôle) and an agent to see their details, or list every agent of the unit |
-| **Besoins collectifs** (`besoincollectif.py`) | Unit-level view: upload a workbook and explore aggregated needs per team or pôle |
+| **Individual needs** (`individual_needs.py`) | Per-agent view: select a unit (pôle) and an agent to see their details, or list every agent of the unit |
+| **Collective needs** (`collective_needs.py`) | Unit-level view: upload a workbook and explore aggregated needs per team or pôle |
 
 Features:
 
@@ -22,7 +22,7 @@ Features:
 
 ```bash
 pip install -r requirements.txt
-streamlit run app_excel.py
+streamlit run app.py
 ```
 
 The app expects `.xlsx` files following INRAE's internal layout. **The code is anonymised and no real data is included in this repository.**
